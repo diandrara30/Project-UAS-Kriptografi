@@ -223,8 +223,11 @@ if menu == "Overview":
         st.markdown("""
         **Anggota Kelompok**  
         Diandra Ramadhina - 240170105
+        
         Lili Mahara  - 240170120
+        
         Afni Zahara  - 240170046
+        
         Puan Rahmatunnisa - 230170127
 
         **Institusi**  
